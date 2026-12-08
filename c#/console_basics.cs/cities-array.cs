@@ -14,7 +14,7 @@ namespace CitiesArray
             for (int i = 0; i < 3; i++)
             {
                 Console.Write("Enter city: ");
-                cities[i] = Console.ReadLine() ?? "";
+                cities[i] = Console.ReadLine();
             }
 
             Console.WriteLine("****** Cities ******");
